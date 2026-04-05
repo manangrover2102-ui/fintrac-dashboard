@@ -1,0 +1,57 @@
+.insights-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.insight-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  transition: transform 0.13s;
+}
+.insight-card:hover { transform: translateY(-1px); }
+
+.insight-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--muted);
+  margin-bottom: 7px;
+}
+
+.insight-value {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  margin-bottom: 5px;
+}
+.insight-value.green { color: var(--green); }
+.insight-value.red   { color: var(--red); }
+
+.insight-note {
+  font-size: 12.5px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* Highlight spans inside insight notes */
+.hl      { font-weight: 600; }
+.hl.red  { color: var(--red); }
+.hl.green{ color: var(--green); }
+.hl.blue { color: var(--accent); }
+
+.cat-dot-lg {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  .insights-grid { grid-template-columns: 1fr; }
+}
